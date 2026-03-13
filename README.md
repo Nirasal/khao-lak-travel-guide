@@ -18,7 +18,7 @@ Viele Reisende nutzen Khao Lak als Ausgangspunkt für Tagesausflüge in die umli
 
 Weitere Informationen über deutschsprachige Touren und Ausflüge findest du hier:
 
-👉 https://khao-lak-ausfluege.de
+👉 [Khao Lak Ausflüge deutschsprachig](https://khao-lak-ausfluege.de)
 
 Die Website bietet Informationen zu:
 
